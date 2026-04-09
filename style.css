@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+}
+    
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #1f2937;
+}
+    
+.page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px 20px 40px;
+}
+    
+.topbar {
+    text-align: center;
+    margin-bottom: 24px;
+}
+    
+.topbar h1 {
+    margin: 0;
+    font-size: 2.4rem;
+    font-weight: 700;
+}
+    
+.subtitle {
+    margin-top: 8px;
+    color: #6b7280;
+    font-size: 0.95rem;
+}
+    
+.task-input-card {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+}
+    
+.task-input-card input {
+    width: 280px;
+    max-width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    outline: none;
+    background: #fff;
+}
+    
+.task-input-card input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+    
+.task-input-card button {
+    padding: 11px 16px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+    
+.task-input-card button:hover {
+    background: #1d4ed8;
+}
+    
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    align-items: start;
+}
+    
+.column {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 14px;
+    min-height: 420px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+    
+.column-header {
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eef2f7;
+}
+    
+.column-header h2 {
+    margin: 0;
+    font-size: 1.15rem;
+    text-align: center;
+}
+    
+.task-list {
+    min-height: 320px;
+    padding: 6px 2px;
+}
+    
+.task {
+    background: #2563eb;
+    color: white;
+    padding: 12px 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    cursor: grab;
+    font-size: 0.95rem;
+    font-weight: 500;
+    box-shadow: 0 3px 8px rgba(37, 99, 235, 0.22);
+    word-break: break-word;
+}
+    
+.task:active {
+    cursor: grabbing;
+}
+    
+.sortable-ghost {
+    opacity: 0.4;
+}
+    
+.sortable-chosen {
+    transform: scale(1.02);
+}
+    
+@media (max-width: 900px) {
+    .board {
+    grid-template-columns: 1fr;
+}
+    .column {
+    min-height: 240px;
+    }
+    
+    .task-list {
+    min-height: 140px;
+    }
+}

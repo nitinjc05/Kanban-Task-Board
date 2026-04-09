@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Board</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="page">
+        <header class="topbar">
+            <h1>Task Board</h1>
+            <p class="subtitle">Kanban-style workflow manager</p>
+        </header>
+        
+        <section class="task-input-card">
+            <input
+             type="text"
+             id="taskInput"
+             placeholder="Enter task..."
+             aria-label="Task title"
+            />
+            <button onclick="addTask()">Add Task</button>
+        </section>
+        
+        <main class="board">
+            <section class="column">
+                <div class="column-header">
+                    <h2>To Do</h2>
+                </div>
+                <div id="todo" class="task-list"></div>
+            </section>
+            
+            <section class="column">
+                <div class="column-header">
+                    <h2>In Progress</h2>
+                </div>
+                <div id="inprogress" class="task-list"></div>
+            </section>
+            
+            <section class="column">
+                <div class="column-header">
+                    <h2>Done</h2>
+                </div>
+                <div id="done" class="task-list"></div>
+            </section>
+        </main>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="app.js"></script>
+</body>
+</html>
